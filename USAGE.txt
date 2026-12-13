@@ -1,0 +1,58 @@
+GTA VI 野外露营与睡觉  /  Camping & Sleep
+
+中文操作
+
+1. 进入离线故事模式，等到能控制角色。找一块安全的室外空地站定，或把车完全停稳。
+   拟真规则开启时，先解除通缉、脱离战斗、离开水面和室内。
+2. 按 F11，或按住 LB 再按十字键下。松开组合键后再选菜单项。F7 用于第一人称视角。
+3. 按 ↑ ↓ 选项，← → 调整数值，Enter 确认，Backspace 返回。手柄用十字键、A 确认、B 返回。
+   再按 F11 或 LB + 十字键下可直接关闭菜单。松开菜单按键后恢复游戏操作。
+4. 可以先选「在此扎营」，也可以直接选睡到 06:00、12:00、18:00 或 00:00。
+   距目标时间不足 30 分钟时会睡到次日该时刻。按时长睡觉时，先调 1 至 24 小时，再选「按自定义时长睡觉」。
+5. 醒来后默认自动收营，左上角的营地距离提示随之消失。想保留营地，可在「露营规则与设置」关闭
+   「睡醒后自动收营」。也可单独关闭「扎营时左上角显示提示条」。保留营地后可手动收营，走远超过 110 米也会收营。
+
+可选道具
+靠近游戏里的帐篷、篝火底座、椅子或睡垫，打开「营地模型与探测」，扫描附近 20 米的道具。
+左右切换候选模型，先在身前测试，确认外观后指定用途。下次扎营时会尝试摆放选中的道具。
+
+English instructions
+
+1. Enter offline story mode and wait until you control the character. Stand still outdoors or stop your car completely.
+   With Realistic Rules enabled, clear your wanted level, leave combat and move out of water and interiors.
+2. Press F11 or hold LB and tap D-pad Down. Release the combo before navigating. F7 controls first-person view.
+3. Use Up/Down to select, Left/Right to adjust, Enter to confirm and Backspace to go back. On a controller, use
+   the D-pad, A to confirm and B to go back. Press F11 or LB + D-pad Down again to close. Release the menu keys to play.
+4. Choose Pitch Camp Here or sleep directly until 06:00, 12:00, 18:00 or 00:00. If the target is less than 30 minutes
+   away, you wake at that time the next day. For a timed rest, set Custom Sleep Duration to 1–24 hours, then select
+   Sleep for Custom Duration.
+5. The camp packs up automatically on wake and the distance indicator disappears. To keep the camp, open Rules & Settings
+   and turn off Auto Pack Up on Wake. Turn off Show Camp Status Pill to hide the indicator while camping.
+   Select Pack Up Camp to clear a retained camp or move more than 110 metres away.
+
+Optional props
+Stand next to an in-game tent, firepit, chair or bedroll. Open Camp Props & Scanner and scan within 20 metres.
+Cycle through the results, test the selected prop, then assign its slot. The mod tries to place it the next time you camp.
+
+安装目录  /  Installation folders
+
+退出游戏，为当前启动器安装 ScriptHook VI 0.4.0。按下表找到对应的 shvi 文件夹。
+Close the game and install ScriptHook VI 0.4.0 for your launcher. Use the matching shvi folder below.
+
+Vodka RDNA     <vodka.exe 所在目录 / folder>\mods\shvi\
+LARP           <Larp>\bin\shvi\
+ReVIctory      <当前配置 / active profile>\revictory\mods\shvi\
+独立宿主 / Standalone    <游戏目录 / game folder>\shvi\
+
+在对应的 shvi 文件夹内  /  Inside the selected shvi folder
+  plugins\camping-sleep.asi    插件，复制到此处安装，移出即可卸载  /  Copy here to install, move out to uninstall
+  camping-sleep.ini            首次进入故事模式时生成，各启动器独立  /  Created on first use, separate per launcher
+  camping-sleep-props.txt      扫描结果  /  Prop scan results
+  shvi.log                     检查是否出现 camping-sleep.asi: load returned 0  /  Check for this line to confirm loading
+
+退出游戏后修改 INI，再启动游戏  /  Edit the INI with the game closed, then relaunch
+  toggle_key_vk = 0x7A         F11
+  gamepad_combo = on           LB + 十字键下  /  LB + D-pad Down
+  auto_pack_on_wake = on       睡醒后自动收营  /  Pack up on wake
+  show_status_hint = on        扎营时显示营地距离  /  Show distance while camped
+  language = auto              自动、中文、英文  /  auto, zh, en

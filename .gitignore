@@ -1,0 +1,9 @@
+/build*/
+/.vs/
+/CMakeUserPresets.json
+*.asi
+*.dll
+*.pdb
+*.log
+*.ini
+camping-sleep-props.txt
